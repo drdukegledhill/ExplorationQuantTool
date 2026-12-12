@@ -31,7 +31,7 @@ A Python tool for quantitative analysis of images using grid-based pixel density
    ```
 2. Install dependencies:
    ```bash
-   pip3 install pillow numpy
+   pip3 install -r requirements.txt
    ```
 
 ### On Windows
@@ -39,7 +39,7 @@ A Python tool for quantitative analysis of images using grid-based pixel density
 1. Download and install Python 3 from [python.org](https://www.python.org/downloads/).
 2. Install dependencies:
    ```bash
-   pip install pillow numpy
+   pip install -r requirements.txt
    ```
 
 **Note:** On some systems, you may need to use `python3` and `pip3` instead of `python` and `pip`.

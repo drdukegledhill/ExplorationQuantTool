@@ -1,0 +1,5 @@
+# Install with: pip install -r requirements.txt
+# Tkinter is also needed for the GUI and folder picker; it ships with most
+# Python installers (on Linux it may need e.g. `sudo apt install python3-tk`).
+pillow>=9.0
+numpy>=1.21
